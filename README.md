@@ -1,12 +1,12 @@
 # Hi, I'm Anurag Singh 👋
 
-**Senior Software Engineer at Jubilant FoodWorks (Domino's India)**, building distributed systems, event-driven platforms and large-scale microservices.
+**Senior Software Engineer at Paytm Travel**, building distributed systems, event-driven platforms and large-scale microservices.
 
 🌐 **Portfolio:** [anuragsinghdev.vercel.app](https://anuragsinghdev.vercel.app)
 💼 **LinkedIn:** [linkedin.com/in/anurag-s01](https://www.linkedin.com/in/anurag-s01/)
 📫 **Email:** mail.anurags01@gmail.com
 
-## What I work on
+## What I've worked on
 
 - **Campaign Engine:** a multi-tenant engine in Java and Spring Boot with a custom rule-evaluation core. It handles 100+ campaign changes per quarter with zero deployments.
 - **Notification Platform:** the platform behind every customer communication across all 5 JFL brands. It sends SMS, Push, Email, WhatsApp and Live Activities through Kafka, and handles millions of requests a day.
